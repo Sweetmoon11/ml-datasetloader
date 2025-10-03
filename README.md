@@ -1,2 +1,5 @@
 # ml-datasetloader
-Notebook en Python que descarga, descomprime y carga un dataset desde UCI Machine Learning Repository. Usa requests, zipfile, scipy y pandas para procesar datos en formato .arff. Ideal para prácticas de análisis y clasificación
+Este proyecto demuestra cómo descargar, descomprimir y cargar un dataset desde el UCI Machine Learning Repository utilizando Python. El notebook incluye el procesamiento de un archivo .arff con scipy, la conversión a pandas.DataFrame,y una vista previa de los datos.
+Ideal para quienes están comenzando en ciencia de datos, machine learning o análisis de datos con Python.
+Ideal para quienes están comenzando en ciencia de datos, machine learning o análisis de datos con Python.
+fuente: https://archive.ics.uci.edu/dataset/212/vertebral+column
